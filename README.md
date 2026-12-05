@@ -1,4 +1,4 @@
-Raymond Zhao Wenlong is an engineer, tech analyst, and director@Bean, based in Hong Kong.  
+Raymond Zhao Wenlong is an engineer, and director@Bean, based in Hong Kong.  
 
 He also offers technical consulting on AI adaptation for organizations and individuals, and alongside life coaching service based on [Stoicism](https://en.wikipedia.org/wiki/Stoicism).   
 
